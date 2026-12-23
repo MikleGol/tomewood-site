@@ -1,0 +1,38 @@
+/* Tomewood: paper, bark and moss. No scripts, no fonts or pictures from elsewhere. */
+:root { color-scheme: light dark; --paper: #fbf7e9; --card: #fffdf4; --ink: #2b2119; --soft: #675949; --moss: #35532e; --on-moss: #fbf7e9; --line: #ddd6bd; --bark: #8a5a35; --fill: #ffe08a }
+@media (prefers-color-scheme: dark) { :root { --paper: #18201a; --card: #212b22; --ink: #f1ead8; --soft: #bdb49f; --moss: #b9d48f; --on-moss: #18201a; --line: #3a4637; --bark: #d19a68 } }
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; overflow-wrap: break-word }
+h1, h2, h3, .brand { font-family: ui-serif, "New York", Georgia, serif; line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(2rem, 7vw, 3.2rem); margin: 0 0 .8rem }
+h2 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); margin: 2.6rem 0 .6rem }
+h3 { font-size: 1.15rem; margin: 1.6rem 0 .3rem }
+a { color: var(--moss); text-underline-offset: .15em }
+a:focus-visible { outline: 3px solid var(--bark); outline-offset: 3px; border-radius: 4px }
+img { display: block; width: 100%; height: auto }
+.skip { position: absolute; left: -99rem } .skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .6rem 1rem; z-index: 1 }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.2rem; padding-top: .8rem; padding-bottom: .8rem }
+header a { display: inline-flex; align-items: center; min-height: 2.75rem }
+.brand { gap: .6rem; margin-right: auto; font-size: 1.3rem; font-weight: 700; color: var(--ink); text-decoration: none }
+.brand img { width: 2.2rem; border-radius: .5rem }
+.wide { max-width: 68rem }
+.soft { color: var(--soft) }
+.lead { font-size: 1.2rem; color: var(--soft); margin: 0 0 1.4rem }
+.leaf { border-radius: 2.2rem .7rem 2.2rem .7rem; overflow: hidden }
+.hero { text-align: center; padding: 1.4rem 0 2rem } .hero p { max-width: 36rem; margin-left: auto; margin-right: auto }
+.store { display: inline-block; background: var(--moss); color: var(--on-moss); font-weight: 600; padding: .8rem 1.6rem; border-radius: 1.4rem .5rem 1.4rem .5rem }
+.rooms, .steps { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); padding: 0; margin: 1.4rem 0; list-style: none }
+.rooms h3, .steps h3 { margin-top: .9rem } .rooms p, .steps p { margin: 0 }
+.steps li, .note { background: var(--card); border: 1px solid var(--line); border-radius: 1.4rem .5rem 1.4rem .5rem; padding: .4rem 1.2rem 1.2rem }
+.note { padding: 1rem 1.2rem }
+.two { display: grid; gap: 1.5rem 3rem; align-items: center; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); margin: 3rem 0 }
+.two h2 { margin-top: 0 } .two .card { max-width: 19rem; margin: 0 auto; border: 1px solid var(--line) }
+li { margin: .3rem 0 }
+.data { width: 100%; border-collapse: collapse } .data th, .data td { text-align: left; vertical-align: top; padding: .7rem .8rem .7rem 0; border-bottom: 1px solid var(--line) }
+@media (max-width: 36rem) { .data thead { position: absolute; left: -99rem } .data tr, .data td { display: block } .data tr { padding: .8rem 0; border-bottom: 1px solid var(--line) } .data td { border: 0; padding: .15rem 0 } .data td::before { content: attr(data-is) ": "; color: var(--soft) } .data td:first-child { font-weight: 600 } .data td:first-child::before { content: "" } }
+.index { columns: 2 12rem; padding: 0; list-style: none } .index a { display: inline-block; padding: .35rem 0 }
+.fill { background: var(--fill); color: #2b2119; padding: 0 .3em; border-radius: .2em }
+footer { margin-top: 3.5rem; padding-top: 1.2rem; padding-bottom: 3rem; border-top: 1px solid var(--line); font-size: .95rem; color: var(--soft) }
+footer a { display: inline-block; padding: .5rem 1.2rem .5rem 0 }
