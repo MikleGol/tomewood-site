@@ -24,6 +24,7 @@ header a { display: inline-flex; align-items: center; min-height: 2.75rem }
 .hero { text-align: center; padding: 1.4rem 0 2rem } .hero p { max-width: 36rem; margin-left: auto; margin-right: auto }
 .store { display: inline-block; background: var(--moss); color: var(--on-moss); font-weight: 600; padding: .8rem 1.6rem; border-radius: 1.4rem .5rem 1.4rem .5rem }
 .rooms, .steps { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); padding: 0; margin: 1.4rem 0; list-style: none }
+@media (min-width: 52rem) { .rooms { grid-template-columns: repeat(6, 1fr) } .rooms li { grid-column: span 2 } .rooms li:nth-child(-n+2) { grid-column: span 3 } }
 .rooms h3, .steps h3 { margin-top: .9rem } .rooms p, .steps p { margin: 0 }
 .steps li, .note { background: var(--card); border: 1px solid var(--line); border-radius: 1.4rem .5rem 1.4rem .5rem; padding: .4rem 1.2rem 1.2rem }
 .note { padding: 1rem 1.2rem }
